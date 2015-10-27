@@ -1,4 +1,4 @@
-Not as common, far more elegant solutions.  
+````Not as common, far more elegant solutions.  
 
 1. Alert box -  
 	Synchronous, forcing user to interact with  
@@ -8,14 +8,14 @@ Not as common, far more elegant solutions.
 2. Confirm box -  
 	Provides a boolean feedback. True or False.  
 	A variable can store that answer.  
-    var c = confirm('are you sure?');  
-    alert(c);`  
+    `var c = confirm('are you sure?');  `
+    `alert(c);`  
 	      ^surrounding the `c` with quotes makes a string!!  
 
 3. Prompt box -  
 	Enables textual feedback from user.  
 	A variable can store that string.  
-    var name = prompt('please enter your name');
-    if(name !== ''){  
-    alert('Hello ' + name);  
-    }
+    `var name = prompt('please enter your name');`
+    `if(name !== ''){  `
+    `alert('Hello ' + name);  `
+    `}`
