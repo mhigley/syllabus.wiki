@@ -11,7 +11,7 @@ Not as common, far more elegant solutions.
 ```javascript
 var c = confirm('are you sure?');    
 alert(c);
-```
+```  
   tip: surrounding the `c` with quotes makes a string!!  
 
 3. Prompt box -  
