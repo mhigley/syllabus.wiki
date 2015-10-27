@@ -16,6 +16,6 @@ Not as common, far more elegant solutions.
 	Enables textual feedback from user.  
 	A variable can store that string.  
 	`var name = prompt('please enter your name');  
-	if(name !== ''){
-		alert('Hello ' + name);
+	if(name !== ''){  
+		alert('Hello ' + name);  
 	}`
