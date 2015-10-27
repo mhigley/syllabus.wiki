@@ -1,4 +1,5 @@
-Pros and Cons.  
+#### Pros and Cons.  
+
 1. Inline -  
   Clutter.  
   Separate your markup from the style from the logic.  
