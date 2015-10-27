@@ -17,13 +17,16 @@ alert(s);
 	A variable can store that answer.  
 ```javascript
 var c = confirm('are you sure?');    
-alert(c);```
+alert(c);
+```
       ^surrounding the `c` with quotes makes a string!!  
 
 3. Prompt box -  
   Enables textual feedback from user.  
   A variable can store that string.  
-    var name = prompt('please enter your name');
-        if(name !== ''){
-        alert('Hello ' + name);
-    }
+```javascript
+var name = prompt('please enter your name');
+    if(name !== ''){
+    alert('Hello ' + name);
+}
+```
