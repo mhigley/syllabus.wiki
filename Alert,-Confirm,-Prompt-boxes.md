@@ -12,7 +12,7 @@ Not as common, far more elegant solutions.
 var c = confirm('are you sure?');    
 alert(c);
 ```
-tip: surrounding the `c` with quotes makes a string!!  
+  tip: surrounding the `c` with quotes makes a string!!  
 
 3. Prompt box -  
   Enables textual feedback from user.  
