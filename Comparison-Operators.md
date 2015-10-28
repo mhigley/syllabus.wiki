@@ -1,10 +1,10 @@
 Used within if statements.  
 
 * `=` (assignment operator)
-* `==` (equal and not the same type)
-* `!=` (not equal)
+* `==` (equal and *not* the same datatype)
+* `!=` (*not* equal)
 * `===` (strict equal and the same type) 99% best practice
-* `!==` (strict not equal)
+* `!==` (strict *not* equal)
 * `>` (greater than)
 * `<` (less than)
 * `>=` (greater than and equal)
