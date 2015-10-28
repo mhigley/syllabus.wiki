@@ -1,6 +1,6 @@
 Welcome to the syllabus wiki!
 
-#### Javascript Introduction
+#### Javascript Basics
 1. [Script Tags](https://github.com/mhigley/syllabus/wiki/Script-Tags)
 2. [Methods of writing Javascript](https://github.com/mhigley/syllabus/wiki/Methods-of-writing-Javascript)
 3. [Console](https://github.com/mhigley/syllabus/wiki/Console)
