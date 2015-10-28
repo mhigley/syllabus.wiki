@@ -9,7 +9,6 @@ true || anything else is ALWAYS true
 
 > **tip:** boolean does not require to be compared to true or false. It IS either true or false.
 
-***
 ######example:
 ```javascript
 var myName = "Matt",
