@@ -7,7 +7,7 @@
 Group operations with parenthesis to override standard order of operations.  
 > ![PEMDAS](https://raw.githubusercontent.com/mhigley/edc/master/syllabus/pemdas.gif)
 
-***
+
 ###### example:
 ```javascript 
 var num1 = 50,
@@ -20,11 +20,9 @@ console.log(num1 + num2 / num3); // equals 100
 console.log((num1 + num2) / num3); // equals 75
 console.log(num4 % num5); // equals 1
 ```
-
+***
 * `++x` or `x++` (increment)
 * `--x` of `x--` (decrement)
-
-***
 ###### example:
 ```javascript
 // prefix
@@ -35,18 +33,15 @@ b = --a; // a = 1, b = 1
 var x = 3;
 y = x--; // y = 3, x = 2
 ```
-
-* `-x` (unary negation)
-
 ***
+* `-x` (unary negation)
 ###### example:
 ```javascript
 var x = 5;
 y = -x; // y = -5, x = 5
 ```
-* `+x` (unary plus)
-
 ***
+* `+x` (unary plus)
 ###### example:
 ```javascript
 +7     // 7
