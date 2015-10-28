@@ -1,4 +1,5 @@
-#### Pros and Cons.  
+< [Home](https://github.com/mhigley/syllabus/wiki)  
+\> [Next](https://github.com/mhigley/syllabus/wiki/Methods-of-writing-Javascript)
 
 1. Inline -  
   Clutter.  
