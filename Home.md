@@ -10,6 +10,6 @@ Welcome to the syllabus wiki!
 7. [Concatination](https://github.com/mhigley/syllabus/wiki/Concatenation)
 8. [Comparison Operators](https://github.com/mhigley/syllabus/wiki/Comparison-Operators)
 9. [Logical Operators](https://github.com/mhigley/syllabus/wiki/Logical-Operators)
-10. [Arithmetic Operators]
+10. [Arithmetic Operators](https://github.com/mhigley/syllabus/wiki/Arithmetic-Operators)
 
 
