@@ -9,5 +9,5 @@ var myName = "Matt",
     myAge = 40,
     isAvail = false;
 
-console.log("My name is "+myName+" and my age is "+ (myAge / 2) + ".  Available today: " + isAvail);
+console.log("My name is " + myName + " and my age is " + (myAge / 2) + ".  Available today: " + isAvail);
 ```
