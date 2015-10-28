@@ -10,4 +10,25 @@ Used within if statements.
 * `>=` (greater than and equal)
 * `<=` (less than and equal)
 
-Using `===` is **always** the best idea. You **should be** expecting data of a specific data type
+Using `===` is **always** the best idea. You **should be** expecting data of a specific data type  
+
+```javascript
+var myName = "Matt",
+	myAge = 40;
+
+if(myAge === 40){
+	console.log('Age is 40')
+}
+
+console.log(myAge == 40);
+console.log(myAge === 40);
+console.log(myAge == '40');
+console.log(myAge === '40');
+console.log(myAge != '40');
+console.log(myAge !== '40');
+console.log(myAge > 35);
+console.log(myAge < 45);
+console.log(myAge <= 45);
+console.log(myAge <= 40);
+console.log(myAge <= 35);
+```
