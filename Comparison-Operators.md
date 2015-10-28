@@ -12,7 +12,9 @@ Used within if statements.
 
 Using `===` is **always** the best idea. You **should be** expecting data of a specific data type  
 
-##### example:
+
+***
+###### example:
 ```javascript
 var myName = "Matt",
 	myAge = 40;
