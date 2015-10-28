@@ -1,3 +1,6 @@
+< [Home](https://github.com/mhigley/syllabus/wiki)
+> [Next]()
+
 Embedded or referenced and executed by a script within the document.  
 View the source code with `view page source'.  
 Javascript is a client-side browser, it runs in the browser.  
