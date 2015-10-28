@@ -23,6 +23,7 @@ console.log(num4 % num5); // equals 1
 ***
 * `++x` or `x++` (increment)
 * `--x` of `x--` (decrement)  
+
 ###### example:
 ```javascript
 // prefix
@@ -35,6 +36,7 @@ y = x--; // y = 3, x = 2
 ```
 ***
 * `-x` (unary negation)  
+
 ###### example:
 ```javascript
 var x = 5;
@@ -42,6 +44,7 @@ y = -x; // y = -5, x = 5
 ```
 ***
 * `+x` (unary plus)  
+
 ###### example:
 ```javascript
 +7     // 7
