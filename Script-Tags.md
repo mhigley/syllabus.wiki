@@ -1,5 +1,5 @@
 < [Home](https://github.com/mhigley/syllabus/wiki)
-> [Next]()
+\> [Next](https://github.com/mhigley/syllabus/wiki/Methods-of-writing-Javascript)
 
 Embedded or referenced and executed by a script within the document.  
 View the source code with `view page source'.  
