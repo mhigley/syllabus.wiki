@@ -7,7 +7,7 @@ Can concatenate any number of additional data types as well.
 ```javascript
 var myName = "Matt",
     myAge = 40,
-    availToday = false;
+    isAvail = false;
 
-console.log("My name is "+myName+" and my age is "+ (myAge / 2) + ".  Available today: " + availToday);
+console.log("My name is "+myName+" and my age is "+ (myAge / 2) + ".  Available today: " + isAvail);
 ```
