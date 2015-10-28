@@ -9,7 +9,7 @@ Welcome to the syllabus wiki!
 6. [NaN, Undefined, Null and typeof](https://github.com/mhigley/syllabus/wiki/NaN,-Undefined,-Null,-typeof)
 7. [Concatination](https://github.com/mhigley/syllabus/wiki/Concatenation)
 8. [Comparison Operators](https://github.com/mhigley/syllabus/wiki/Comparison-Operators)
-9. [Logical Operators]
+9. [Logical Operators](https://github.com/mhigley/syllabus/wiki/Logical-Operators)
 10. [Arithmetic Operators]
 
 
