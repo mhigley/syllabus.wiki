@@ -8,7 +8,7 @@ Welcome to the syllabus wiki!
 5. [Alert, Confirm and Prompt Boxes](https://github.com/mhigley/syllabus/wiki/Alert,-Confirm,-Prompt-boxes)
 6. [NaN, Undefined, Null and typeof](https://github.com/mhigley/syllabus/wiki/NaN,-Undefined,-Null,-typeof)
 7. [Concatination](https://github.com/mhigley/syllabus/wiki/Concatenation)
-8. [Comparison Operators]
+8. [Comparison Operators](https://github.com/mhigley/syllabus/wiki/Comparison-Operators)
 9. [Logical Operators]
 10. [Arithmetic Operators]
 
