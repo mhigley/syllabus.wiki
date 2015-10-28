@@ -10,7 +10,7 @@ Used within if statements.
 * `>=` (greater than and equal)
 * `<=` (less than and equal)
 
-> **tip:** Using `===` is **always** the best idea. You **should be** expecting data of a specific data type  
+> **tip:** Using `===` is *always* the best idea. You *should be* expecting data of a specific data type  
 
 ###### example:
 ```javascript
