@@ -1,4 +1,4 @@
-< [Home](https://github.com/mhigley/syllabus/wiki)
+< [Home](https://github.com/mhigley/syllabus/wiki)  
 \> [Next](https://github.com/mhigley/syllabus/wiki/Methods-of-writing-Javascript)
 
 Embedded or referenced and executed by a script within the document.  
