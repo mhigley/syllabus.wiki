@@ -7,7 +7,7 @@ Short circuit evaluation: (left to right evaluation)
 false && anything else is ALWAYS false  
 true || anything else is ALWAYS true  
 
-> tip: boolean does not require to be compared to true or false. It IS either true or false.
+> **tip:** boolean does not require to be compared to true or false. It IS either true or false.
 
 ***
 ######example:
