@@ -1,0 +1,1 @@
+The Anchor Tag is the crux of the entire internet. It creates the spider"web" enabling us to jump from one page to another.
